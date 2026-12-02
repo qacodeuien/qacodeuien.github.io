@@ -1,0 +1,70 @@
+
+<html>
+<head>..Votre Site. Project 164 [DEMO] </head>
+<body>
+
+Test pour l'interception For debug History Site 
+<script id="DI-Journey-qAQAAHNjVmNFTaQAAABnNWhwSDZUAAAA" type="text/javascript" src="https://demo-t.dialoginsight.com/js/Journey/1/qAQAAHNjVmNFTaQAAABnNWhwSDZUAAAA/DI.Journey-min.js"></script>
+
+
+function OFSYS_Tracking_onload()
+            {
+                DI.Journey.Set("OFSYSDebug", "1");
+                //DI.Journey.Set("OFSYSDebugProcess", "1");
+                console.log('tracking onload');
+                DI.Journey.Track();
+                OFSYS_Tracker2.Set("idContact", "10");
+               OFSYS_Tracker2.Set("clKey", "k7hMxn");
+
+DI.Journey.ECommerce.ProductView({
+idProduct :'2',
+Product : {//Non requis
+idProduct : '2',
+idCategory : '1',
+ProductName : 'product 2',
+},
+Category: {//Non requis
+idCategory : '1',
+CategoryName : 'catégorie 1'
+}}); 
+          DI.Journey.Track();   
+          
+          //DI.Journey.Track('Test');   
+
+DI.Journey.ECommerce.AddTransaction({
+idTransaction: '1111',
+idCart: '18', //Non requis
+affiliation: 'MyStore', //Non requis
+revenue: '10',
+tax: '16.5',
+shipping: '10.00'
+});
+
+
+DI.Journey.ECommerce.AddItem({
+idTransaction: '1111',
+productName: 'product 2',
+idProduct: '2',
+category: '1',//Non requis
+idCategory: '1',//Non requis
+Price_unit: '100',
+Price_total: '116.5',
+quantity: '1'
+});
+
+
+DI.Journey.ECommerce.SubmitTransaction(); 
+
+
+            }
+
+</script>
+    </br>
+     
+
+     </br>
+     
+</body>
+  
+</html>
+
